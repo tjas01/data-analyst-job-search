@@ -10,7 +10,7 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-11-18 03:24 PM PST*
+*Last updated: 2026-11-21 01:41 PM PST*
 
 ### Postings from the last 24 hours
 
@@ -18,11 +18,11 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 ### Open roles (no timestamp available)
 
-**1. Senior Data Analyst, Enterprise | 1Password | Remote | FullTime**
+**1. Internship, Supply Chain Analyst (Summer 2027) | Pivotal | Palo Alto, CA | Full-time (Non-exempt)**
 - Posted: Unknown
-- Link: https://jobs.ashbyhq.com/1password/577f47a1-f80d-4d5b-8212-9e38e749c004
+- Link: https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be
 - Match score: 6/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title aligns with BA/ERP target roles.
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
 <!-- JOBS_END -->
 

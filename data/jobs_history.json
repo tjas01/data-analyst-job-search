@@ -1,20 +1,4 @@
 {
-  "f5b2c464581d": {
-    "title": "Senior Data Analyst \u2013 Marketing",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/156941-senior-data-analyst-marketing",
-    "date_seen": "2026-10-25T17:56:39.823030+00:00",
-    "score": 6,
-    "dated": true
-  },
-  "2b2073353d29": {
-    "title": "Customer Success Operations Analyst",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/156880-customer-success-operations-analyst-4",
-    "date_seen": "2026-10-25T17:56:39.823030+00:00",
-    "score": 7,
-    "dated": true
-  },
   "5aea82b7fd0d": {
     "title": "Staff Analytics Engineer",
     "company": "Unknown",
@@ -204,6 +188,14 @@
     "company": "1Password",
     "url": "https://jobs.ashbyhq.com/1password/577f47a1-f80d-4d5b-8212-9e38e749c004",
     "date_seen": "2026-11-18T22:24:58.797521+00:00",
+    "score": 6,
+    "dated": false
+  },
+  "d95ab1018e83": {
+    "title": "Internship, Supply Chain Analyst (Summer 2027)",
+    "company": "Pivotal",
+    "url": "https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be",
+    "date_seen": "2026-11-21T20:41:55.048171+00:00",
     "score": 6,
     "dated": false
   }
