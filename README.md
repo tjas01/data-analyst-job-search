@@ -10,19 +10,19 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-03 09:57 AM PST*
+*Last updated: 2026-12-06 03:08 PM PST*
 
 ### Postings from the last 24 hours
 
-*No new dated postings in the last 24 hours.*
+**1. Data Analyst II | Unknown | Remote | Unknown**
+- Posted: Sun, 06 De
+- Link: https://jobicy.com/jobs/167731-data-analyst-ii
+- Match score: 6/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
 ### Open roles (no timestamp available)
 
-**1. Analytics Engineering Advocate - Europe | Lightdash | Remote | FullTime**
-- Posted: Unknown
-- Link: https://jobs.ashbyhq.com/Lightdash/309706bc-1081-48b6-89dc-f769bbe17e6d
-- Match score: 5/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
+*No undated roles found.*
 
 <!-- JOBS_END -->
 

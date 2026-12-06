@@ -1,44 +1,4 @@
 {
-  "7abf2fc4d4ef": {
-    "title": "Senior Data Analyst (BigQuery): Health & Wellness (3-month project)",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/159718-senior-data-analyst-bigquery-health-wellness-3-month-project",
-    "date_seen": "2026-11-08T19:15:16.216699+00:00",
-    "score": 6,
-    "dated": true
-  },
-  "2ae8e71bcc7a": {
-    "title": "Staff Data Analyst, Marketing",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/159746-staff-data-analyst-marketing",
-    "date_seen": "2026-11-08T19:15:16.216699+00:00",
-    "score": 6,
-    "dated": true
-  },
-  "c6b2c0297d5b": {
-    "title": "Analytics Engineering Manager, FinCrime",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/160265-analytics-engineering-manager-fincrime",
-    "date_seen": "2026-11-09T23:37:58.982839+00:00",
-    "score": 5,
-    "dated": true
-  },
-  "a32c2905c419": {
-    "title": "Lead Data Analyst",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/160026-lead-data-analyst",
-    "date_seen": "2026-11-09T23:37:58.982839+00:00",
-    "score": 6,
-    "dated": true
-  },
-  "20ec92a996ea": {
-    "title": "Senior Data Analyst",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/152859-senior-data-analyst",
-    "date_seen": "2026-11-11T21:38:19.325541+00:00",
-    "score": 6,
-    "dated": true
-  },
   "b9024ff55395": {
     "title": "Business Intelligence Analytics Engineer",
     "company": "Unknown",
@@ -158,5 +118,13 @@
     "date_seen": "2026-12-03T16:57:12.538438+00:00",
     "score": 5,
     "dated": false
+  },
+  "a0d4b96c731a": {
+    "title": "Data Analyst II",
+    "company": "Unknown",
+    "url": "https://jobicy.com/jobs/167731-data-analyst-ii",
+    "date_seen": "2026-12-06T22:08:56.945629+00:00",
+    "score": 6,
+    "dated": true
   }
 }
