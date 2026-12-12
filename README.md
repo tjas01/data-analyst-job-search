@@ -10,31 +10,25 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-11 12:22 AM PST*
+*Last updated: 2026-12-12 12:18 AM PST*
 
 ### Postings from the last 24 hours
 
-*No new dated postings in the last 24 hours.*
-
-### Open roles (no timestamp available)
-
-**1. Maven Clinic: Senior Revenue Operations Analyst | Unknown | Remote | Unknown**
-- Posted: Thu, 10 De
-- Link: https://weworkremotely.com/remote-jobs/maven-clinic-senior-revenue-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
-- Match score: 7/10
-- Why this fits: Strong keyword match (Python scorer, Gemini unavailable). Signals: SAP/ERP mentioned in description.
-
-**2. Lead Data Analyst | Unknown | Remote | Unknown**
-- Posted: Thu, 10 De
-- Link: https://jobicy.com/jobs/160026-lead-data-analyst
+**1. Senior Data Analyst | Unknown | Remote | Unknown**
+- Posted: Sat, 12 De
+- Link: https://jobicy.com/jobs/152859-senior-data-analyst
 - Match score: 6/10
 - Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
-**3. Staff Analytics Engineer | Unknown | Remote | Unknown**
-- Posted: Thu, 10 De
-- Link: https://jobicy.com/jobs/168324-staff-analytics-engineer-4
-- Match score: 5/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
+**2. Marketing & GTM Data Analyst | Unknown | Remote | Unknown**
+- Posted: Sat, 12 De
+- Link: https://jobicy.com/jobs/161415-marketing-gtm-data-analyst
+- Match score: 6/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
+
+### Open roles (no timestamp available)
+
+*No undated roles found.*
 
 <!-- JOBS_END -->
 
