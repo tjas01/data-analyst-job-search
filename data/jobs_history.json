@@ -1,20 +1,4 @@
 {
-  "d57b91cfb45f": {
-    "title": "Analytics Engineer (AI) | Martech",
-    "company": "Unknown",
-    "url": "https://jobicy.com/jobs/162992-analytics-engineer-ai-martech",
-    "date_seen": "2026-11-17T22:43:08.901159+00:00",
-    "score": 5,
-    "dated": false
-  },
-  "05f1351ecabf": {
-    "title": "Senior Data Analyst, Enterprise",
-    "company": "1Password",
-    "url": "https://jobs.ashbyhq.com/1password/577f47a1-f80d-4d5b-8212-9e38e749c004",
-    "date_seen": "2026-11-18T22:24:58.797521+00:00",
-    "score": 6,
-    "dated": false
-  },
   "d95ab1018e83": {
     "title": "Internship, Supply Chain Analyst (Summer 2027)",
     "company": "Pivotal",
@@ -158,5 +142,21 @@
     "date_seen": "2026-12-12T07:18:06.779442+00:00",
     "score": 6,
     "dated": true
+  },
+  "b9024ff55395": {
+    "title": "Business Intelligence Analytics Engineer",
+    "company": "Unknown",
+    "url": "https://jobicy.com/jobs/162465-business-intelligence-analytics-engineer",
+    "date_seen": "2026-12-16T07:13:41.467472+00:00",
+    "score": 6,
+    "dated": true
+  },
+  "bee72f715587": {
+    "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
+    "company": "Unknown",
+    "url": "https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2",
+    "date_seen": "2026-12-16T07:13:41.467472+00:00",
+    "score": 6,
+    "dated": false
   }
 }
