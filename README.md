@@ -10,19 +10,23 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-17 12:27 PM PST*
+*Last updated: 2026-12-18 12:21 PM PST*
 
 ### Postings from the last 24 hours
 
-*No new dated postings in the last 24 hours.*
+**1. Principal Data Analyst | Unknown | Remote | Unknown**
+- Posted: Fri, 18 De
+- Link: https://jobicy.com/jobs/169750-principal-data-analyst
+- Match score: 6/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
 ### Open roles (no timestamp available)
 
-**1. Senior Business Systems Analyst, Post-Sales | Ramp | Remote | FullTime**
+**1. Internship, Supply Chain Analyst (Summer 2027) | Pivotal | Palo Alto, CA | Full-time (Non-exempt)**
 - Posted: Unknown
-- Link: https://jobs.ashbyhq.com/ramp/aa2184ef-ddfd-42f4-bba3-a587161aa474
-- Match score: 8/10
-- Why this fits: Strong keyword match (Python scorer, Gemini unavailable). Signals: title is a top-priority BSA role.
+- Link: https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be
+- Match score: 6/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
 <!-- JOBS_END -->
 
