@@ -10,31 +10,25 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-22 01:37 PM PST*
+*Last updated: 2026-12-23 01:26 PM PST*
 
 ### Postings from the last 24 hours
 
-*No new dated postings in the last 24 hours.*
-
-### Open roles (no timestamp available)
-
-**1. Sales Business Analyst | Unknown | Remote | Unknown**
-- Posted: Tue, 22 De
-- Link: https://jobicy.com/jobs/170396-sales-business-analyst-2
-- Match score: 6/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title aligns with BA/ERP target roles.
-
-**2. Binance Accelerator Program – Research Data Analyst | Unknown | Remote | Unknown**
-- Posted: Tue, 22 De
-- Link: https://jobicy.com/jobs/170387-binance-accelerator-program-research-data-analyst
+**1. Customer Insights Data Analyst (Permanent work from home) | Unknown | Remote | Unknown**
+- Posted: Wed, 23 De
+- Link: https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home
 - Match score: 6/10
 - Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
 
-**3. Analytics Engineer – Campaign Intelligence | Unknown | Remote | Unknown**
-- Posted: Tue, 22 De
-- Link: https://jobicy.com/jobs/163705-analytics-engineer-campaign-intelligence
+**2. Senior Sales Operations Analyst | Unknown | Remote | Unknown**
+- Posted: Wed, 23 De
+- Link: https://jobicy.com/jobs/170772-senior-sales-operations-analyst-2
 - Match score: 5/10
 - Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
+
+### Open roles (no timestamp available)
+
+*No undated roles found.*
 
 <!-- JOBS_END -->
 
