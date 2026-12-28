@@ -10,21 +10,15 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-23 01:26 PM PST*
+*Last updated: 2026-12-28 04:59 PM PST*
 
 ### Postings from the last 24 hours
 
-**1. Customer Insights Data Analyst (Permanent work from home) | Unknown | Remote | Unknown**
-- Posted: Wed, 23 De
-- Link: https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home
+**1. Senior Business Analyst – Freelance | Unknown | Remote | Unknown**
+- Posted: Mon, 28 De
+- Link: https://jobicy.com/jobs/172501-senior-business-analyst-freelance
 - Match score: 6/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title matches target analyst roles.
-
-**2. Senior Sales Operations Analyst | Unknown | Remote | Unknown**
-- Posted: Wed, 23 De
-- Link: https://jobicy.com/jobs/170772-senior-sales-operations-analyst-2
-- Match score: 5/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title aligns with BA/ERP target roles.
 
 ### Open roles (no timestamp available)
 
