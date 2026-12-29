@@ -10,19 +10,25 @@ Built for: Business Analyst, Business Systems Analyst, Data Analyst, SAP/ERP Ana
 
 <!-- JOBS_START -->
 
-*Last updated: 2026-12-28 04:59 PM PST*
+*Last updated: 2026-12-29 02:39 PM PST*
 
 ### Postings from the last 24 hours
 
-**1. Senior Business Analyst – Freelance | Unknown | Remote | Unknown**
-- Posted: Mon, 28 De
-- Link: https://jobicy.com/jobs/172501-senior-business-analyst-freelance
-- Match score: 6/10
-- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: title aligns with BA/ERP target roles.
+*No new dated postings in the last 24 hours.*
 
 ### Open roles (no timestamp available)
 
-*No undated roles found.*
+**1. Marketing Operations Analyst  | D2l | Canada | Unknown**
+- Posted: Unknown
+- Link: https://www.d2l.com/careers/jobs/?job_id=8333965&gh_jid=8333965
+- Match score: 5/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
+
+**2. Analytics Engineering Advocate - Europe | Lightdash | Remote | FullTime**
+- Posted: Unknown
+- Link: https://jobs.ashbyhq.com/Lightdash/309706bc-1081-48b6-89dc-f769bbe17e6d
+- Match score: 5/10
+- Why this fits: Moderate keyword match (Python scorer, Gemini unavailable). Signals: partial keyword match on title.
 
 <!-- JOBS_END -->
 
